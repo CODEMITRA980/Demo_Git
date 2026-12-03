@@ -11,14 +11,28 @@ public int add(){
 
 // logic
 
+<<<<<<< Updated upstream
 }
+=======
+
+
+
+
+
+
+
+>>>>>>> Stashed changes
 
 
 
 // JIRA - 102 
 
+<<<<<<< Updated upstream
 
 public int start(){
+=======
+public int add(){
+>>>>>>> Stashed changes
 
 // logic
 
