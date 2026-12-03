@@ -5,27 +5,23 @@ int a =101;
 int s=203;
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// JIRA - 102 
-
+// JIRA - 101
 
 public int add(){
 
 // logic
 
 }
+
+
+
+// JIRA - 102 
+
+
+public int start(){
+
+// logic
+
+}
+
+
