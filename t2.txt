@@ -6,3 +6,29 @@ int c = a+b;
 
 System.out.println(c);
 
+
+
+
+<<<<<<< Updated upstream
+
+
+
+
+
+
+
+
+
+// jira 02 
+
+String str = "ShivaHanuman";
+=======
+//jira 1 
+
+String str = "Amit Rai";
+
+
+
+
+
+>>>>>>> Stashed changes
