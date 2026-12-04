@@ -3,4 +3,8 @@ int t3 =110;
 
 
 String s = "string";
+
 int b =500;
+
+int a =200;
+
