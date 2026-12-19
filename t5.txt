@@ -1,0 +1,12 @@
+There is lots of developers but among them some of the dsa expert 
+int a =20;
+int b=40;
+int c=30;
+
+int d = a+b+c;
+system.out.println(d);
+
+the quick brown fox jumped over the lazy dog .
+
+System changes 
+
